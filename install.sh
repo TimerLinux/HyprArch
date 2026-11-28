@@ -62,4 +62,5 @@ main() {
     sudo rm /usr/share/applications/qv4l2.desktop
     sudo rm /usr/share/applications/qvidcap.desktop
 }
+echo ":: Gotowe. Zrestartuj komputer: sudo reboot"
 main "$@"; exit
