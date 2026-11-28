@@ -61,6 +61,5 @@ main() {
     sudo rm /usr/share/applications/uuctl.desktop
     sudo rm /usr/share/applications/qv4l2.desktop
     sudo rm /usr/share/applications/qvidcap.desktop
-    sudo reboot
 }
 main "$@"; exit
