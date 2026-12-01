@@ -7,7 +7,6 @@ main() {
     nautilus \
     btop \
     nwg-look \
-    bazaar \
     xdg-desktop-portal-hyprland \
     power-profiles-daemon \
     fastfetch \
