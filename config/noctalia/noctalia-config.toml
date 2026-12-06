@@ -169,15 +169,6 @@ wallpaper_scheme = "m3-content"
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty" ]
     enable_community_templates = false
 
-[wallpaper.default]
-path = "/home/nixos/Obrazy/wallhaven-gpwxrq.jpg"
-
-[wallpaper.last]
-path = "/home/nixos/Obrazy/wallhaven-gpwxrq.jpg"
-
-[wallpaper.monitors.DP-1]
-path = "/home/nixos/Obrazy/wallhaven-gpwxrq.jpg"
-
 [widget.clock]
 anchor = true
 
