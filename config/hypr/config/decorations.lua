@@ -4,8 +4,8 @@ hl.config({
         disable_hyprland_logo   = true,
     },
     general = {
-        gaps_in          = 10,
-        gaps_out         = 20,
+        gaps_in          = 5,
+        gaps_out         = 10,
         border_size      = 1,
         allow_tearing    = false,
         layout           = "dwindle",
