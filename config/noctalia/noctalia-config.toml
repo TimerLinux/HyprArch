@@ -42,15 +42,6 @@ icon_size = 32
 item_spacing = 16
 launcher_custom_image = "~/.config/hypr/avatar.png"
 launcher_position = "start"
-pinned = [
-    "kitty",
-    "org.gnome.Nautilus",
-    "com.vscodium.codium",
-    "com.discordapp.Discord",
-    "io.github.Faugus.faugus-launcher",
-    "steam",
-    "firefox"
-]
 radius = 80
 shadow = false
 show_dots = true
