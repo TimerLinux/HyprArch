@@ -1,5 +1,5 @@
 [audio]
-sound_volume = 0.99999997764825821
+sound_volume = 0.9999999776482582
 
 [bar.default]
 background_opacity = 0.4999999888241291
@@ -7,7 +7,7 @@ end = [ "tray", "notifications", "volume", "session" ]
 margin_ends = 720
 padding = 16
 radius = 80
-shadow = false
+shadow = true
 start = [ "cpu", "sysmon", "ram", "workspaces" ]
 thickness = 32
 widget_spacing = 16
@@ -42,8 +42,9 @@ icon_size = 32
 item_spacing = 16
 launcher_custom_image = "~/.config/hypr/avatar.png"
 launcher_position = "start"
+pinned = [ "kitty", "org.gnome.Nautilus", "codium", "discord", "io.github.Faugus.faugus-launcher", "steam", "firefox" ]
 radius = 80
-shadow = false
+shadow = true
 show_dots = true
 
 [hooks]
@@ -155,7 +156,7 @@ settings_window_translucent = true
     show_shortcuts = false
 
     [shell.shadow]
-    alpha = 0.99999997764825821
+    alpha = 0.9999999776482582
 
 [theme]
 builtin = "Rosé Pine"
@@ -167,6 +168,15 @@ wallpaper_scheme = "m3-content"
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty" ]
     enable_community_templates = false
+
+[wallpaper.default]
+path = "/home/nixos/Obrazy/wallhaven-nkorgd.jpg"
+
+[wallpaper.last]
+path = "/home/nixos/Obrazy/wallhaven-nkorgd.jpg"
+
+[wallpaper.monitors.DP-1]
+path = "/home/nixos/Obrazy/wallhaven-nkorgd.jpg"
 
 [widget.clock]
 anchor = true
