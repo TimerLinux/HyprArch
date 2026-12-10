@@ -42,7 +42,6 @@ icon_size = 32
 item_spacing = 16
 launcher_custom_image = "~/.config/hypr/avatar.png"
 launcher_position = "start"
-pinned = [ "kitty", "org.gnome.Nautilus", "codium", "discord", "io.github.Faugus.faugus-launcher", "steam", "firefox" ]
 radius = 80
 shadow = true
 show_dots = true
@@ -168,15 +167,6 @@ wallpaper_scheme = "m3-content"
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty" ]
     enable_community_templates = false
-
-[wallpaper.default]
-path = "/home/nixos/Obrazy/wallhaven-nkorgd.jpg"
-
-[wallpaper.last]
-path = "/home/nixos/Obrazy/wallhaven-nkorgd.jpg"
-
-[wallpaper.monitors.DP-1]
-path = "/home/nixos/Obrazy/wallhaven-nkorgd.jpg"
 
 [widget.clock]
 anchor = true
