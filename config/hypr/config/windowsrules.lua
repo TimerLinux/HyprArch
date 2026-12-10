@@ -16,3 +16,9 @@ hl.window_rule({
     },
     no_focus = true,
 })
+
+hl.window_rule({
+    name             = "firefox-fullscreen",
+    match            = { class = "^firefox$" },
+    fullscreen_state = "0 2",
+})

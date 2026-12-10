@@ -17,6 +17,28 @@ hl.bind("ALT + Tab",       hl.dsp.exec_cmd(ipc .. "window-switcher hold"))
 hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
+local function ws_scroll(dir)
+    return function()
+        local cur = hl.get_active_workspace()
+        if cur == nil then return end
+
+        local ids = {}
+        for _, ws in ipairs(hl.get_workspaces()) do
+            if ws.id > 0 then table.insert(ids, ws.id) end
+        end
+        table.sort(ids)
+        if #ids == 0 then return end
+
+        if dir > 0 and cur.id >= ids[#ids] then return end
+        if dir < 0 and cur.id <= ids[1] then return end
+
+        hl.dispatch(hl.dsp.focus({ workspace = dir > 0 and "e+1" or "e-1" }))
+    end
+end
+
+hl.bind(mainMod .. " + mouse_down", ws_scroll(1))
+hl.bind(mainMod .. " + mouse_up",   ws_scroll(-1))
+
 hl.bind("PRINT",               	     hl.dsp.exec_cmd(ipc .. "screenshot-fullscreen"))
 hl.bind(mainMod .. " + PRINT",       hl.dsp.exec_cmd(ipc .. "screenshot-region"))
 
