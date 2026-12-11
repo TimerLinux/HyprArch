@@ -48,6 +48,7 @@ show_dots = true
 
 [hooks]
 colors_changed = "~/.config/hypr/scripts/theme-reload"
+started = "sleep 1 && pw-play /run/current-system/sw/share/sounds/freedesktop/stereo/service-login.oga"
 
 [location]
 auto_locate = true
