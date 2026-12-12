@@ -68,8 +68,8 @@ main() {
         app.zen_browser.zen
         com.discordapp.Discord
         com.valvesoftware.Steam
+        com.valvesoftware.Steam.CompatibilityTool.Proton-GE
         com.vscodium.codium
-        com.vysp3r.ProtonPlus
         io.github.Faugus.faugus-launcher
         io.github.giantpinkrobots.varia
         io.github.ilya_zlobintsev.LACT
