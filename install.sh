@@ -62,8 +62,12 @@ main() {
 
     # Flatpak
     sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-    sudo flatpak install -y --noninteractive flathub io.github.kolunmi.Bazaar
+    sudo flatpak install -y --noninteractive flathub io.github.kolunmi.Bazaar com.valvesoftware.Steam
     sudo flatpak override --filesystem=xdg-config/gtk-3.0:ro --filesystem=xdg-config/gtk-4.0:ro
+
+    # Reguły udev dla padów (Steam z Flatpaka)
+    sudo curl -L -o /etc/udev/rules.d/60-steam-input.rules https://raw.githubusercontent.com/ValveSoftware/steam-devices/master/60-steam-input.rules
+    sudo udevadm control --reload
 
     # Ukrycie zbędnych skrótów w launcherze (przetrwa aktualizacje pakietów)
     mkdir -p ~/.local/share/applications
