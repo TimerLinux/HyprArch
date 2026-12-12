@@ -65,8 +65,10 @@ main() {
     FLATPAKS=(
         app.zen_browser.zen
         com.valvesoftware.Steam
+        com.vscodium.codium
         io.github.Faugus.faugus-launcher
         io.github.giantpinkrobots.varia
+        io.github.ilya_zlobintsev.LACT
         io.github.kolunmi.Bazaar
         io.github.radiolamp.mangojuice
         org.qbittorrent.qBittorrent
