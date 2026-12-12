@@ -29,6 +29,8 @@ main() {
         qt5-wayland
         qt6-wayland
         reflector
+        unrar
+        unzip
         uwsm
         xdg-desktop-portal-hyprland
     )
