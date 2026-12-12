@@ -1,34 +1,36 @@
 #!/usr/bin/env bash
 main() {
     cd "$HOME" || exit 1
-    sudo pacman -S --needed --noconfirm \
-    hyprland \
-    kitty \
-    nautilus \
-    btop \
-    nwg-look \
-    xdg-desktop-portal-hyprland \
-    power-profiles-daemon \
-    fastfetch \
-    fish \
-    adw-gtk-theme \
-    qt6-wayland \
-    qt5-wayland \
-    pacman-contrib \
-    uwsm \
-    python-pillow \
-    icoextract \
-    ffmpegthumbnailer \
-    oxygen-cursors \
-    papirus-icon-theme \
-    nvidia-open \
-    fuse2 \
-    flatpak \
-    reflector \
-    base-devel \
-    git \
-    noctalia-greeter \
-    noctalia
+        PKGS=(
+        adw-gtk-theme
+        base-devel
+        btop
+        fastfetch
+        ffmpegthumbnailer
+        fish
+        flatpak
+        fuse2
+        git
+        hyprland
+        icoextract
+        kitty
+        nautilus
+        noctalia
+        noctalia-greeter
+        nvidia-open
+        nwg-look
+        oxygen-cursors
+        pacman-contrib
+        papirus-icon-theme
+        power-profiles-daemon
+        python-pillow
+        qt5-wayland
+        qt6-wayland
+        reflector
+        uwsm
+        xdg-desktop-portal-hyprland
+    )
+    sudo pacman -S --needed --noconfirm "${PKGS[@]}"
     git clone https://github.com/TimerLinux/HyprArch.git
     cp -a ~/HyprArch/config/. ~/.config/
     chmod +x ~/.config/hypr/scripts/theme-reload
