@@ -68,7 +68,6 @@ main() {
         app.zen_browser.zen
         com.discordapp.Discord
         com.valvesoftware.Steam
-        com.valvesoftware.Steam.CompatibilityTool.Proton-GE
         com.vscodium.codium
         io.github.Faugus.faugus-launcher
         io.github.giantpinkrobots.varia
@@ -79,7 +78,8 @@ main() {
         org.kde.ark
         org.qbittorrent.qBittorrent
         org.videolan.VLC
-        runtime/org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
+        org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
+        com.valvesoftware.Steam.CompatibilityTool.Proton-GE
     )
     sudo flatpak install -y --noninteractive flathub "${FLATPAKS[@]}"
     sudo flatpak override --filesystem=xdg-config/gtk-3.0:ro --filesystem=xdg-config/gtk-4.0:ro
