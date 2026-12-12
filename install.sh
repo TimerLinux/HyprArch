@@ -20,6 +20,7 @@ main() {
     icoextract \
     ffmpegthumbnailer \
     oxygen-cursors \
+    papirus-icon-theme \
     nvidia-open \
     fuse2 \
     flatpak \
