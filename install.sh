@@ -78,6 +78,7 @@ main() {
         org.gimp.GIMP
         org.kde.ark
         org.qbittorrent.qBittorrent
+        org.videolan.VLC
         runtime/org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
     )
     sudo flatpak install -y --noninteractive flathub "${FLATPAKS[@]}"
