@@ -62,7 +62,17 @@ main() {
 
     # Flatpak
     sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-    sudo flatpak install -y --noninteractive flathub io.github.kolunmi.Bazaar com.valvesoftware.Steam
+    FLATPAKS=(
+        app.zen_browser.zen
+        com.valvesoftware.Steam
+        io.github.Faugus.faugus-launcher
+        io.github.giantpinkrobots.varia
+        io.github.kolunmi.Bazaar
+        io.github.radiolamp.mangojuice
+        org.qbittorrent.qBittorrent
+        runtime/org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
+    )
+    sudo flatpak install -y --noninteractive flathub "${FLATPAKS[@]}"
     sudo flatpak override --filesystem=xdg-config/gtk-3.0:ro --filesystem=xdg-config/gtk-4.0:ro
 
     # Reguły udev dla padów (Steam z Flatpaka)
