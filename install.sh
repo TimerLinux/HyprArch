@@ -29,9 +29,6 @@ main() {
     noctalia-greeter \
     noctalia
     git clone https://github.com/TimerLinux/HyprArch.git
-    git clone https://aur.archlinux.org/paru-bin.git
-    cd paru-bin
-    makepkg -si --noconfirm
     cp -a ~/HyprArch/config/. ~/.config/
     chmod +x ~/.config/hypr/scripts/theme-reload
     sudo cp ~/HyprArch/system/reflector/reflector.conf /etc/xdg/reflector/reflector.conf
@@ -52,7 +49,7 @@ main() {
     sudo sed -i 's/^HOOKS=.*/HOOKS=(systemd autodetect microcode modconf block filesystems)/' /etc/mkinitcpio.conf
     sudo mkinitcpio -P
     cd "$HOME"
-    rm -rf ~/HyprArch ~/paru-bin
+    rm -rf ~/HyprArch
     sudo rm /usr/share/applications/lstopo.desktop
     sudo rm /usr/share/applications/dev.noctalia.Noctalia.desktop
     sudo rm /usr/share/applications/uuctl.desktop
