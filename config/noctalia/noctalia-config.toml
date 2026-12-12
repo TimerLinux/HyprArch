@@ -42,6 +42,16 @@ icon_size = 32
 item_spacing = 16
 launcher_custom_image = "~/.config/noctalia/logo.png"
 launcher_position = "start"
+pinned = [
+    "kitty",
+    "org.gnome.Nautilus",
+    "com.vscodium.codium",
+    "io.github.kolunmi.Bazaar",
+    "com.discordapp.Discord",
+    "io.github.Faugus.faugus-launcher",
+    "com.valvesoftware.Steam",
+    "app.zen_browser.zen"
+]
 radius = 80
 shadow = true
 show_dots = true
