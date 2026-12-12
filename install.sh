@@ -64,8 +64,10 @@ main() {
     sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
     FLATPAKS=(
         app.zen_browser.zen
+        com.discordapp.Discord
         com.valvesoftware.Steam
         com.vscodium.codium
+        com.vysp3r.ProtonPlus
         io.github.Faugus.faugus-launcher
         io.github.giantpinkrobots.varia
         io.github.ilya_zlobintsev.LACT
