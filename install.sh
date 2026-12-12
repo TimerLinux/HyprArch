@@ -75,6 +75,7 @@ main() {
         io.github.ilya_zlobintsev.LACT
         io.github.kolunmi.Bazaar
         io.github.radiolamp.mangojuice
+        org.gimp.GIMP
         org.kde.ark
         org.qbittorrent.qBittorrent
         runtime/org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
