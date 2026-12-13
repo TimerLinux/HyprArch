@@ -3,3 +3,4 @@ export QT_QPA_PLATFORM="wayland;xcb"
 export XCURSOR_THEME="Oxygen_White"
 export XCURSOR_SIZE=24
 export GDK_WAYLAND_DISABLE=ext_background_effect_manager_v1
+export MANGOHUD=1
