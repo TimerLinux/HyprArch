@@ -47,6 +47,7 @@ pinned = [
     "org.gnome.Nautilus",
     "com.vscodium.codium",
     "io.github.kolunmi.Bazaar",
+    "com.ktechpit.whatsie",
     "com.discordapp.Discord",
     "io.github.Faugus.faugus-launcher",
     "com.valvesoftware.Steam",
