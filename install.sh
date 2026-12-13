@@ -2,7 +2,7 @@
 main() {
     cd "$HOME" || exit 1
 
-    # Pakiety
+    # Packages
     PKGS=(
         adw-gtk-theme
         base-devel
@@ -36,18 +36,18 @@ main() {
     )
     sudo pacman -S --needed --noconfirm "${PKGS[@]}"
 
-    # Pobranie repo
+    # Clone repo
     rm -rf ~/HyprArch
     git clone https://github.com/TimerLinux/HyprArch.git
 
-    # Konfiguracja użytkownika
+    # User configuration
     cp -a ~/HyprArch/config/. ~/.config/
     chmod +x ~/.config/hypr/scripts/theme-reload
     xdg-mime default org.gnome.Nautilus.desktop inode/directory
     sudo chsh -s /usr/bin/fish "$USER"
     sudo usermod -c "Arch Linux" "$USER"
 
-    # Konfiguracja systemu
+    # System configuration
     sudo cp ~/HyprArch/system/reflector/reflector.conf /etc/xdg/reflector/reflector.conf
     sudo cp ~/HyprArch/system/greetd/config.toml /etc/greetd/config.toml
     sudo mkdir -p /var/lib/noctalia-greeter
@@ -55,7 +55,7 @@ main() {
     sudo noctalia-greeter passwordless-sync enable "$USER"
     echo "ntsync" | sudo tee /etc/modules-load.d/ntsync.conf
 
-    # Usługi
+    # Services
     sudo systemctl disable getty@tty1.service
     sudo systemctl enable greetd
     sudo systemctl enable --now btrfs-scrub@-.timer
@@ -67,6 +67,7 @@ main() {
     FLATPAKS=(
         app.zen_browser.zen
         com.discordapp.Discord
+        com.ktechpit.whatsie
         com.valvesoftware.Steam
         com.vscodium.codium
         io.github.Faugus.faugus-launcher
@@ -78,7 +79,6 @@ main() {
         org.kde.ark
         org.qbittorrent.qBittorrent
         org.videolan.VLC
-        com.ktechpit.whatsie
         org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
         com.valvesoftware.Steam.CompatibilityTool.Proton-GE
     )
@@ -87,23 +87,23 @@ main() {
     # Flatpak overrides
     sudo flatpak override --filesystem=xdg-config/gtk-3.0:ro --filesystem=xdg-config/gtk-4.0:ro
     sudo flatpak override --filesystem='~/.var/app/com.valvesoftware.Steam' io.github.Faugus.faugus-launcher
-    
-    # Reguły udev dla padów (Steam z Flatpaka)
+
+    # Udev rules for gamepads (Flatpak Steam)
     sudo curl -L -o /etc/udev/rules.d/60-steam-input.rules https://raw.githubusercontent.com/ValveSoftware/steam-devices/master/60-steam-input.rules
     sudo udevadm control --reload
 
-    # Ukrycie zbędnych skrótów w launcherze (przetrwa aktualizacje pakietów)
+    # Hide unneeded launcher entries (survives package updates)
     mkdir -p ~/.local/share/applications
     for app in lstopo dev.noctalia.Noctalia uuctl qv4l2 qvidcap; do
         printf '[Desktop Entry]\nType=Application\nName=%s\nNoDisplay=true\n' "$app" > ~/.local/share/applications/"$app".desktop
     done
 
-    # Kernel i initramfs
+    # Kernel and initramfs
     for p in quiet fbcon=vc:2-6; do grep -qw -- "$p" /etc/kernel/cmdline || sudo sed -i "1 s|\$| $p|" /etc/kernel/cmdline; done
     sudo sed -i 's/^HOOKS=.*/HOOKS=(systemd autodetect microcode modconf block filesystems)/' /etc/mkinitcpio.conf
     sudo mkinitcpio -P
 
-    # Sprzątanie
+    # Cleanup
     rm -rf ~/HyprArch
 }
 main "$@"; exit
