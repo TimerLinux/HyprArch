@@ -83,8 +83,11 @@ main() {
         com.valvesoftware.Steam.CompatibilityTool.Proton-GE
     )
     sudo flatpak install -y --noninteractive flathub "${FLATPAKS[@]}"
+
+    # Flatpak overrides
     sudo flatpak override --filesystem=xdg-config/gtk-3.0:ro --filesystem=xdg-config/gtk-4.0:ro
     sudo flatpak override --filesystem='~/.var/app/com.valvesoftware.Steam' io.github.Faugus.faugus-launcher
+    
     # Reguły udev dla padów (Steam z Flatpaka)
     sudo curl -L -o /etc/udev/rules.d/60-steam-input.rules https://raw.githubusercontent.com/ValveSoftware/steam-devices/master/60-steam-input.rules
     sudo udevadm control --reload
