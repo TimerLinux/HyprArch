@@ -78,6 +78,7 @@ main() {
         org.kde.ark
         org.qbittorrent.qBittorrent
         org.videolan.VLC
+        com.ktechpit.whatsie
         org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
         com.valvesoftware.Steam.CompatibilityTool.Proton-GE
     )
