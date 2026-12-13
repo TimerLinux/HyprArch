@@ -69,6 +69,7 @@ main() {
         com.discordapp.Discord
         com.ktechpit.whatsie
         com.valvesoftware.Steam
+        com.vysp3r.ProtonPlus
         com.vscodium.codium
         io.github.Faugus.faugus-launcher
         io.github.giantpinkrobots.varia
