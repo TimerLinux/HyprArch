@@ -78,6 +78,7 @@ main() {
         io.github.radiolamp.mangojuice
         org.gimp.GIMP
         org.kde.ark
+        org.gnome.Loupe
         org.qbittorrent.qBittorrent
         org.videolan.VLC
         org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
