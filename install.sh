@@ -82,7 +82,6 @@ main() {
         org.qbittorrent.qBittorrent
         org.videolan.VLC
         org.freedesktop.Platform.VulkanLayer.MangoHud/x86_64/26.08
-        com.valvesoftware.Steam.CompatibilityTool.Proton-GE
     )
     sudo flatpak install -y --noninteractive flathub "${FLATPAKS[@]}"
 
