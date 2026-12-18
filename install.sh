@@ -26,6 +26,7 @@ main() {
         papirus-icon-theme
         power-profiles-daemon
         python-pillow
+        speech-dispatcher
         qt5-wayland
         qt6-wayland
         reflector
