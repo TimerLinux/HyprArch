@@ -61,6 +61,24 @@ show_dots = true
 colors_changed = "~/.config/hypr/scripts/theme-reload"
 started = "sleep 1 && pw-play /usr/share/sounds/freedesktop/stereo/service-login.oga"
 
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = false
+    timeout = 200.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 300.0
+
 [location]
 auto_locate = true
 
